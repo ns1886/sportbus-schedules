@@ -1,42 +1,6 @@
 {
   "fahrplaene": [
     {
-      "filename": "sportbus_fahrplan_winter_aussersaison.json",
-      "gueltigVon": "2025-11-29",
-      "gueltigBis": "2025-12-19",
-      "beschreibung": "Wintersportbus Hauptsaison - 30-Minuten-Takt"
-    },
-    {
-      "filename": "sportbus_fahrplan_winter_hauptsaison.json",
-      "gueltigVon": "2025-12-20",
-      "gueltigBis": "2026-01-04",
-      "beschreibung": "Wintersportbus Hauptsaison - 15-Minuten-Takt"
-    },
-    {
-      "filename": "sportbus_fahrplan_winter_nebensaison.json",
-      "gueltigVon": "2026-01-05",
-      "gueltigBis": "2026-01-23",
-      "beschreibung": "Wintersportbus Vorsaison - 30-Minuten-Takt"
-    },
-    {
-      "filename": "sportbus_fahrplan_winter_hauptsaison.json",
-      "gueltigVon": "2026-01-24",
-      "gueltigBis": "2026-03-01",
-      "beschreibung": "Wintersportbus Hauptsaison - 15-Minuten-Takt"
-    },
-    {
-      "filename": "sportbus_fahrplan_winter_nebensaison.json",
-      "gueltigVon": "2026-03-02",
-      "gueltigBis": "2026-03-29",
-      "beschreibung": "Wintersportbus Vorsaison - 30-Minuten-Takt"
-    },
-    {
-      "filename": "sportbus_fahrplan_winter_aussersaison.json",
-      "gueltigVon": "2026-03-30",
-      "gueltigBis": "2026-04-12",
-      "beschreibung": "Wintersportbus Hauptsaison - 30-Minuten-Takt"
-    },
-    {
       "filename": "sportbus_fahrplan_sommer_nebensaison.json",
       "gueltigVon": "2026-05-14",
       "gueltigBis": "2026-07-10",
@@ -53,6 +17,55 @@
       "gueltigVon": "2026-08-10",
       "gueltigBis": "2026-11-01",
       "beschreibung": "Sommersportbus Nebensaison - 30-Minuten-Takt"
+    },
+    {
+      "filename": "sportbus_fahrplan_winter_aussersaison.json",
+      "gueltigVon": "2026-11-28",
+      "gueltigBis": "2026-12-18",
+      "beschreibung": "Wintersportbus Aussersaison - 30-Minuten-Takt",
+      "pdfFilename": "sportbus-fahrplan-winter-2026-2027.pdf"
+    },
+    {
+      "filename": "sportbus_fahrplan_winter_hauptsaison.json",
+      "gueltigVon": "2026-12-19",
+      "gueltigBis": "2027-01-03",
+      "beschreibung": "Wintersportbus Hauptsaison - 15-Minuten-Takt",
+      "pdfFilename": "sportbus-fahrplan-winter-2026-2027.pdf"
+    },
+    {
+      "filename": "sportbus_fahrplan_winter_nebensaison.json",
+      "gueltigVon": "2027-01-04",
+      "gueltigBis": "2027-01-29",
+      "beschreibung": "Wintersportbus Nebensaison - 15/30-Minuten-Takt",
+      "pdfFilename": "sportbus-fahrplan-winter-2026-2027.pdf"
+    },
+    {
+      "filename": "sportbus_fahrplan_winter_hauptsaison.json",
+      "gueltigVon": "2027-01-30",
+      "gueltigBis": "2027-03-07",
+      "beschreibung": "Wintersportbus Hauptsaison - 15-Minuten-Takt",
+      "pdfFilename": "sportbus-fahrplan-winter-2026-2027.pdf"
+    },
+    {
+      "filename": "sportbus_fahrplan_winter_nebensaison.json",
+      "gueltigVon": "2027-03-08",
+      "gueltigBis": "2027-03-11",
+      "beschreibung": "Wintersportbus Nebensaison - 15/30-Minuten-Takt",
+      "pdfFilename": "sportbus-fahrplan-winter-2026-2027.pdf"
+    },
+    {
+      "filename": "sportbus_fahrplan_winter_fruehling.json",
+      "gueltigVon": "2027-03-12",
+      "gueltigBis": "2027-04-04",
+      "beschreibung": "Wintersportbus Nebensaison + Frühling am Berg (Zusatzkurse Linie Rot)",
+      "pdfFilename": "sportbus-fahrplan-winter-2026-2027.pdf"
+    },
+    {
+      "filename": "sportbus_fahrplan_winter_aussersaison.json",
+      "gueltigVon": "2027-04-05",
+      "gueltigBis": "2027-04-11",
+      "beschreibung": "Wintersportbus Aussersaison - 30-Minuten-Takt",
+      "pdfFilename": "sportbus-fahrplan-winter-2026-2027.pdf"
     }
   ]
 }
