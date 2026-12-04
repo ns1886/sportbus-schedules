@@ -1,0 +1,184 @@
+{
+  "haltestellen": {
+    "blau_clavadoiras_ab": {
+      "id": "blau_clavadoiras_ab",
+      "name": "Clavadoiras ab",
+      "latitude": 46.7216,
+      "longitude": 9.5585
+    },
+    "rot_clavadoiras_ab": {
+      "id": "rot_clavadoiras_ab",
+      "name": "Clavadoiras ab",
+      "latitude": 46.7216,
+      "longitude": 9.5585
+    },
+    "lenzerheide_post": {
+      "id": "lenzerheide_post",
+      "name": "Lenzerheide Post",
+      "latitude": 46.7274,
+      "longitude": 9.5579
+    },
+    "blau_altersheim": {
+      "id": "blau_altersheim",
+      "name": "Altersheim",
+      "latitude": 46.7299,
+      "longitude": 9.5565
+    },
+    "blau_sportzentrum": {
+      "id": "blau_sportzentrum",
+      "name": "Sportzentrum",
+      "latitude": 46.733980,
+      "longitude": 9.556251
+    },
+    "blau_dieschen_sot": {
+      "id": "blau_dieschen_sot",
+      "name": "Dieschen Sot",
+      "latitude": 46.736869,
+      "longitude": 9.556357
+    },
+    "blau_rothornbahn": {
+      "id": "blau_rothornbahn",
+      "name": "Rothornbahn",
+      "latitude": 46.7398,
+      "longitude": 9.5566
+    },
+    "blau_canols": {
+      "id": "blau_canols",
+      "name": "Valbella, Canols",
+      "latitude": 46.7444,
+      "longitude": 9.5566
+    },
+    "blau_posthotel": {
+      "id": "blau_posthotel",
+      "name": "Valbella, Posthotel",
+      "latitude": 46.7485,
+      "longitude": 9.5557
+    },
+    "blau_skilift": {
+      "id": "blau_skilift",
+      "name": "Valbella, Skilift",
+      "latitude": 46.7472,
+      "longitude": 9.5530
+    },
+    "blau_seehof": {
+      "id": "blau_seehof",
+      "name": "Seehof",
+      "latitude": 46.7429,
+      "longitude": 9.5489
+    },
+    "blau_fadail": {
+      "id": "blau_fadail",
+      "name": "Fadail/Lido",
+      "latitude": 46.7347,
+      "longitude": 9.5473
+    },
+    "blau_central": {
+      "id": "blau_central",
+      "name": "Central",
+      "latitude": 46.7286,
+      "longitude": 9.5526
+    },
+    "blau_val_sporz": {
+      "id": "blau_val_sporz",
+      "name": "Val Sporz",
+      "latitude": 46.7253,
+      "longitude": 9.5476
+    },
+    "blau_skischulplatz": {
+      "id": "blau_skischulplatz",
+      "name": "Skischulplatz",
+      "latitude": 46.7287,
+      "longitude": 9.5551
+    },
+    "blau_tankstelle": {
+      "id": "blau_tankstelle",
+      "name": "Tankstelle",
+      "latitude": 46.7242,
+      "longitude": 9.5578
+    },
+    "rot_skischulplatz": {
+      "id": "rot_skischulplatz",
+      "name": "Skischulplatz",
+      "latitude": 46.7288,
+      "longitude": 9.5550
+    },
+    "rot_val_sporz": {
+      "id": "rot_val_sporz",
+      "name": "Val Sporz",
+      "latitude": 46.7253,
+      "longitude": 9.5477
+    },
+    "rot_central": {
+      "id": "rot_central",
+      "name": "Central",
+      "latitude": 46.7288,
+      "longitude": 9.5525
+    },
+    "rot_fadail": {
+      "id": "rot_fadail",
+      "name": "Fadail/Lido",
+      "latitude": 46.7349,
+      "longitude": 9.5472
+    },
+    "rot_seehof": {
+      "id": "rot_seehof",
+      "name": "Seehof",
+      "latitude": 46.7429,
+      "longitude": 9.5490
+    },
+    "rot_skilift": {
+      "id": "rot_skilift",
+      "name": "Valbella, Skilift",
+      "latitude": 46.7474,
+      "longitude": 9.5534
+    },
+    "rot_posthotel": {
+      "id": "rot_posthotel",
+      "name": "Valbella, Posthotel",
+      "latitude": 46.7484,
+      "longitude": 9.5557
+    },
+    "rot_canols": {
+      "id": "rot_canols",
+      "name": "Valbella, Canols",
+      "latitude": 46.7445,
+      "longitude": 9.5564
+    },
+    "rot_rothornbahn": {
+      "id": "rot_rothornbahn",
+      "name": "Rothornbahn",
+      "latitude": 46.7397,
+      "longitude": 9.5566
+    },
+    "rot_dieschen_sot": {
+      "id": "rot_dieschen_sot",
+      "name": "Dieschen Sot",
+      "latitude": 46.7368,
+      "longitude": 9.5562
+    },
+    "rot_sportzentrum": {
+      "id": "rot_sportzentrum",
+      "name": "Sportzentrum",
+      "latitude": 46.733980,
+      "longitude": 9.556124
+    },
+    "rot_altersheim": {
+      "id": "rot_altersheim",
+      "name": "Altersheim",
+      "latitude": 46.7296,
+      "longitude": 9.5566
+    },
+    "rot_tankstelle": {
+      "id": "rot_tankstelle",
+      "name": "Tankstelle",
+      "latitude": 46.7242,
+      "longitude": 9.5578
+    },
+    "clavadoiras_an": {
+      "id": "clavadoiras_an",
+      "name": "Clavadoiras an",
+      "latitude": 46.7217,
+      "longitude": 9.5585
+    }
+  }
+}

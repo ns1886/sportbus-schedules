@@ -1,0 +1,60 @@
+name: Fahrplan-Prüfung
+
+# Prüft bei jeder Änderung, ob die Fahrpläne gültig sind.
+# Bei Fehlern: rotes ✗ am Commit + automatisch ein Issue "Fahrplan-Fehler" (Benachrichtigung an den Repo-Besitzer).
+# Sobald alles wieder stimmt, wird das Issue automatisch geschlossen.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1"   # jeden Montag früh: warnt z. B., wenn bald keine Periode mehr gilt
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fahrpläne prüfen
+        id: pruefung
+        run: python3 scripts/pruefe_fahrplaene.py
+
+      - name: Issue bei Fehler eröffnen oder aktualisieren
+        if: failure() && steps.pruefung.outcome == 'failure' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create fahrplan-fehler --color B60205 --description "Automatische Fahrplan-Prüfung" 2>/dev/null || true
+          {
+            cat pruefbericht.md
+            echo
+            echo "Commit: ${{ github.sha }} · [Prüflauf ansehen](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})"
+            echo
+            echo "_Die App behält bei ungültigen Dateien den zuletzt funktionierenden Fahrplan. Dieses Issue schliesst sich automatisch, sobald die Prüfung wieder grün ist._"
+          } > issue.md
+          nummer=$(gh issue list --label fahrplan-fehler --state open --json number --jq '.[0].number')
+          if [ -n "$nummer" ]; then
+            gh issue comment "$nummer" --body-file issue.md
+          else
+            gh issue create --title "Fahrplan-Fehler gefunden" --label fahrplan-fehler --body-file issue.md
+          fi
+
+      - name: Offenes Issue schliessen, wenn wieder alles stimmt
+        if: success() && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for nummer in $(gh issue list --label fahrplan-fehler --state open --json number --jq '.[].number'); do
+            gh issue close "$nummer" --comment "✅ Prüfung wieder grün (Commit ${{ github.sha }})."
+          done
