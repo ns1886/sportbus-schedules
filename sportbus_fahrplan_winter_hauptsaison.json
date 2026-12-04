@@ -1,4 +1,10 @@
 {
+  "skigebiet": {
+    "Rothornbahn": "Rothornbahn",
+    "Valbella, Skilift": "Skilift Valbella",
+    "Fadail/Lido": "Skilift Fadail",
+    "Val Sporz": "Sesselbahn Tgantieni"
+  },
   "linien": {
     "blau": {
       "name": "Linie Blau",
