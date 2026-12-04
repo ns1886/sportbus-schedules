@@ -16,10 +16,12 @@ Beispiel:
       "lat": 46.7280,
       "lon": 9.5560,
       "text_de": "Gute Pizza, 2 Min. ab Haltestelle",
-      "text_en": "Great pizza, 2 min from the stop"
+      "text_en": "Great pizza, 2 min from the stop",
+      "url": "https://www.example.ch"
     }
   ]
 }
 ```
 
 `kategorie`: essen, cafe, ski, shops, praktisch
+`url` (optional): Website des Orts – erscheint als Button "Website". Hat Apple Maps schon eine Website hinterlegt, wird sie sonst automatisch verwendet.
