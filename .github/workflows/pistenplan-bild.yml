@@ -1,0 +1,49 @@
+name: Pistenplan-Bild
+
+# Erstellt tagsüber alle 30 Minuten ein Bild der offiziellen Panoramakarte für die Apple-TV-App.
+# Das Bild liegt im Branch "pistenplan" (wird jedes Mal überschrieben, damit das Repo nicht wächst):
+# https://raw.githubusercontent.com/ns1886/sportbus-schedules/pistenplan/pistenplan.jpg
+# Pausieren: im Tab "Actions" → "Pistenplan-Bild" → "…" → "Disable workflow".
+
+on:
+  schedule:
+    - cron: "*/30 6-17 * * *"   # UTC → ca. 07:00–18:30 Uhr Schweizer Winterzeit
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pistenplan
+  cancel-in-progress: true
+
+jobs:
+  bild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Playwright installieren
+        run: |
+          npm init -y >/dev/null
+          npm install playwright@1 >/dev/null
+          npx playwright install --with-deps chromium
+
+      - name: Bild erstellen
+        run: node scripts/pistenplan_bild.mjs
+
+      - name: Im Branch "pistenplan" veröffentlichen
+        run: |
+          mkdir -p /tmp/ausgabe && cp pistenplan.jpg pistenplan.json /tmp/ausgabe/
+          cd /tmp/ausgabe
+          git init -q -b pistenplan
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pistenplan.jpg pistenplan.json
+          git commit -q -m "Pistenplan-Bild $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pistenplan
