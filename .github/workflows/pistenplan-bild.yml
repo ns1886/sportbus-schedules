@@ -7,7 +7,7 @@ name: Pistenplan-Bild
 
 on:
   schedule:
-    - cron: "*/30 6-17 * * *"   # UTC → ca. 07:00–18:30 Uhr Schweizer Winterzeit
+    - cron: "7,37 5-17 * * *"   # UTC → ca. 06:07–18:37 Uhr Schweizer Winterzeit (krumme Minuten, da GitHub volle/halbe Stunden oft verzögert)
   workflow_dispatch:
 
 permissions:
